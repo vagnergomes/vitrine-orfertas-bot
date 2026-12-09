@@ -1,1 +1,42 @@
 @import "tailwindcss";
+
+/*
+ * Fonte da marca. Coloque os arquivos em public/fonts/ com estes nomes.
+ * Se o arquivo não existir, o navegador usa a fonte de reserva (Inter).
+ */
+@font-face {
+  font-family: "Mathematic Elegance";
+  src:
+    url("/fonts/MathematicElegance.woff2") format("woff2"),
+    url("/fonts/MathematicElegance.ttf") format("truetype");
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Mathematic Elegance", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Cor principal (azul claro). Troque estes valores para ajustar o tom da marca. */
+  --color-brand-50: #f0f8ff;
+  --color-brand-100: #e0f0fe;
+  --color-brand-200: #bae2fd;
+  --color-brand-300: #7dcdfc;
+  --color-brand-400: #38b4f8;
+  --color-brand-500: #0ea0e9;
+  --color-brand-600: #0284c7;
+  --color-brand-700: #0369a1;
+  --color-brand-800: #075985;
+  --color-brand-900: #0c4a6e;
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

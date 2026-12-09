@@ -5,7 +5,7 @@ const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY;
 
 export const supabase = createClient(supabaseUrl, supabaseAnonKey);
 
-const BUCKET_NAME = 'imagens-ofertas-bot';
+export const BUCKET_NAME = 'imagens-ofertas-bot';
 
 export function resolverUrlImagem(caminhoOuUrl?: string | null): string {
   if (!caminhoOuUrl) {
