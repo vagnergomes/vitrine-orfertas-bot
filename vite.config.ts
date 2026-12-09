@@ -7,10 +7,10 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   build: {
     rolldownOptions: {
-      // Duas páginas: a vitrine (/) e o painel de administração (/painel-pajfakkn/)
+      // Duas páginas: a vitrine (/) e o painel de administração (/painel-devadmin/)
       input: {
         vitrine: fileURLToPath(new URL('./index.html', import.meta.url)),
-        painel: fileURLToPath(new URL('./painel-pajfakkn/index.html', import.meta.url)),
+        painel: fileURLToPath(new URL('./painel-devadmin/index.html', import.meta.url)),
       },
     },
   },
